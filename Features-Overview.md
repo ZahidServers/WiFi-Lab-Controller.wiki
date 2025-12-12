@@ -1,5 +1,3 @@
-# Features Overview
-
 WiFi Lab Controller provides:
 
 ### 🔹 Safe Disconnect
