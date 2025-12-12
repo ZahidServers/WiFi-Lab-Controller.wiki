@@ -30,7 +30,7 @@ Powerful educational Wi-Fi analysis toolkit
 
 ## 🖥️ Device & OS Guides
 - [🍓 Raspberry Pi Setup](Raspberry-Pi-Setup)
-- [🐧 Linux / Kali / Parrot Notes](Linux-Kali-Parrot-Notes)
+- [🐧 Linux / Kali / Parrot Notes](Installation-Guide#%EF%B8%8F-debian-based-systems-pep-668)
 
 ---
 
