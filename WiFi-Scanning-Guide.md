@@ -16,3 +16,10 @@ Scanning uses:
 * Writes output to CSV
 * Parses CSV live
 * Updates table with BSSID, channel, ESSID
+
+---
+
+## Auto-stop feature
+
+Scan stops automatically after 10 seconds
+to avoid continuous airodump lock.
