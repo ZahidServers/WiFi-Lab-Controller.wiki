@@ -15,9 +15,9 @@ Powerful educational Wi-Fi analysis toolkit
 ## 📡 WiFi Scanning & Modes
 - [📻 WiFi Scanning Guide](WiFi-Scanning-Guide)
 - [🧪 Deauth Mode (Educational)](Deauthentication-Mode-%28Educational%29)
-- [📡 Interface Support & Limitations](Interface-Support-and-Limitations)
+- [📡 Interface Support & Limitations](Interface-Support-%26-Limitations)
 - [🛠 Monitor Mode Troubleshooting](Monitor-Mode-Troubleshooting)
-- [⚠ NetworkManager Issues & Fixes](NetworkManager-Issues-and-Fixes)
+- [⚠ NetworkManager Issues & Fixes](NetworkManager-Issues-%26-Fixes)
 
 ---
 
@@ -35,7 +35,7 @@ Powerful educational Wi-Fi analysis toolkit
 ---
 
 ## 🧯 Troubleshooting
-- [❗ Common Errors & Fixes](Common-Errors-and-Fixes)
+- [❗ Common Errors & Fixes](Common-Errors-%26-Fixes)
 - [❓ FAQ](FAQ)
 
 ---
