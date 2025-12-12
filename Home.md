@@ -32,7 +32,7 @@ in a **controlled lab environment** for learning and research.
 - [[WiFi Scanning Guide]]
 - [[Fake AP Setup]]
 - [[DNS Redirection Guide]]
-- [[Deauth Mode (Educational)]]
+- [[Deauthentication Mode (Educational)]]
 - [[Monitor Mode Troubleshooting]]
 - [[Interface Support & Limitations]]
 - [[NetworkManager Issues & Fixes]]
