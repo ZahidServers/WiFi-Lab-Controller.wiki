@@ -1,5 +1,3 @@
-# Installation Guide
-
 WiFi Lab Controller supports:
 
 ✔ Kali Linux  
